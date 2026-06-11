@@ -1,0 +1,9 @@
+Hello, World!
+
+This is my first note.
+
+If this text appears on screen, then Mario Notes is functioning properly.
+
+Now it's time to spend three hours fixing a bug caused by a missing semicolon.
+
+Good luck.
